@@ -43,7 +43,7 @@ which will download zipped repository to your machine.
 
     git checkout <latest_branch>
 
-so that it checks out latest branch. Subsequent PTSA version branches will be called __ptsa_1.0.1__, __ptsa_1.0.2__, __ptsa_1.1.0__ etc...
+so that it checks out latest branch. Subsequent PTSA version branches will be called _ptsa_1.0.1_, __ptsa_1.0.2__, __ptsa_1.1.0__ etc...
 
 
 After you downloaded PTSA go to PTSA directory and run the following command
