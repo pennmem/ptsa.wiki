@@ -14,11 +14,11 @@ The following Python packages will be required to build/run PTSA:
 
 To install those dependencies in conda/anaconda python distribution type the following:
 
-   conda install numpy scipy xarray
+    conda install numpy scipy xarray
 
 followed by 
 
-   pip install PyWavelets
+    pip install PyWavelets
 
 In addition to those you will need to make sure you have 
 * c and c++ compilers together with appropriate SDK
