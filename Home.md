@@ -10,9 +10,34 @@ The following Python packages will be required to build/run PTSA:
 * numpy
 * scipy
 * PyWavelets
+* xarray
 
+In addition to those you will need to make sure you have 
+* c and c++ compilers together with appropriate SDK
+* swig  - www.swig.org - needed to generate Python bindings for some C++ modules distributed with PTSA
 
 # Installation
 
-##
+To download PTSA you can either clone PTSA repository by typing the following from your shell:
+
+mkdir PTSA_GIT
+cd PTSA_GIT
+git clone https://github.com/maciekswat/ptsa_new .
+
+or click the following link:
+
+https://github.com/maciekswat/ptsa_new/archive/ptsa_installer.zip
+
+which will download zipped repository to your machine.
+
+After you downloaded PTSA go to PTSA directory and run the following command
+
+python setup.py install
+
+This will start the installation process that will involve compilation of fftw library, compilation of c/c++ PTSA extension modules and copying of Python files into '''site-packages''' directory of your python distribution
+
+Assuming everything went OK , at this point you should have PTSA distribution ready to run. 
+
+Please send us your feedback/suggestions
+
 
