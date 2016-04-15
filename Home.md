@@ -20,9 +20,9 @@ In addition to those you will need to make sure you have
 
 To download PTSA you can either clone PTSA repository by typing the following from your shell:
 
-mkdir PTSA_GIT
-cd PTSA_GIT
-git clone https://github.com/maciekswat/ptsa_new .
+    mkdir PTSA_GIT
+    cd PTSA_GIT
+    git clone https://github.com/maciekswat/ptsa_new .
 
 or click the following link:
 
