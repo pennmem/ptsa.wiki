@@ -32,7 +32,7 @@ which will download zipped repository to your machine.
 
 After you downloaded PTSA go to PTSA directory and run the following command
 
-python setup.py install
+    python setup.py install
 
 This will start the installation process that will involve compilation of fftw library, compilation of c/c++ PTSA extension modules and copying of Python files into '''site-packages''' directory of your python distribution
 
