@@ -39,11 +39,11 @@ https://github.com/maciekswat/ptsa_new/archive/ptsa_1.0.0.zip
 
 which will download zipped repository to your machine.
 
-****Notice****: It is a good idea to check the latest version of ptsa using https://github.com/maciekswat/ptsa_new page interface and modify accordingly call 
+***Notice***: It is a good idea to check the latest version of ptsa using https://github.com/maciekswat/ptsa_new page interface and modify accordingly the call 
 
     git checkout <latest_branch>
 
-so that it checks out latest branch. Subsequent PTSA version branches will be called ptsa_1.0.1, ptsa_1.0.2, ptsa_1.1.0 etc...
+so that it checks out latest branch. Subsequent PTSA version branches will be called __ptsa_1.0.1__, __ptsa_1.0.2__, __ptsa_1.1.0__ etc...
 
 
 After you downloaded PTSA go to PTSA directory and run the following command
