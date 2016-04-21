@@ -54,6 +54,11 @@ This will start the installation process that will involve compilation of fftw l
 
 Assuming everything went OK , at this point you should have PTSA distribution ready to run. 
 
+#Basic PTSA Usage
+
+The following IPython notebook demonstrates how one can use PTSA to build and test memory classifier
+[Building Classifier of Good Memory Using PTSA](https://github.com/maciekswat/ptsa_new/blob/master/ptsa/tests/test_classifier_notebook-R1111M-presentation.ipynb)
+
 Please send us your feedback/suggestions
 
 
