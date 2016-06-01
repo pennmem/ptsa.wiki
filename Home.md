@@ -24,6 +24,40 @@ In addition to those you will need to make sure you have
 * c and c++ compilers together with appropriate SDK
 * swig  - www.swig.org - needed to generate Python bindings for some C++ modules distributed with PTSA
 
+## Fixing bug in xarray 0.7.2
+**IMPORTANT**
+xarray has a bug that prevents it from handling properly DataArrays whose dimensions are numpy record arrays. PTSA actually relies on this functionality quite a lot so you have two choices:
+1. Downgrade to xray 0.6.x branch
+2. Patch xarray code by replacing implementation of 
+
+    def array_equiv(arr1, arr2):
+
+function in xarray/core/ops.py (it will be located in site-packages directory of your Python installation) with te following code:
+
+    def array_equiv(arr1, arr2):
+        """Like np.array_equal, but also allows values to be NaN in both arrays
+        """
+        arr1, arr2 = as_like_arrays(arr1, arr2)
+        if arr1.shape != arr2.shape:
+            return False
+    
+        flag_array = (arr1 == arr2)
+    
+        # GH837, GH861
+        # isnull fcn from pandas will throw TypeError when run on numpy structured array
+        # therefore for dims that are np structured arrays we skip testing for nan
+    
+        try:
+    
+            flag_array |= (isnull(arr1) & isnull(arr2))
+    
+        except TypeError:
+            pass
+    
+        return bool(flag_array.all())
+
+ 
+
 # Installation
 
 To download PTSA you can either clone PTSA repository by typing the following from your shell:
@@ -60,5 +94,4 @@ The following IPython notebook demonstrates how one can use PTSA to build and te
 [Building Classifier of Good Memory Using PTSA](https://github.com/maciekswat/ptsa_new/blob/master/ptsa/tests/test_classifier_notebook-R1111M-presentation.ipynb)
 
 Please send us your feedback/suggestions
-
 
