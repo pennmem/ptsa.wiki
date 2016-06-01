@@ -1,5 +1,7 @@
 Welcome to PTSA Wiki
 
+For Full PTSA documentation please see http://ptsa.readthedocs.io/en/latest/index.html
+
 # Prerequisites
 To install PTSA on your machine you need the following software on your machine (we tested PTSA on linux and OSX systems):
 * python 2.7 - we recommend anaconda or miniconda python distributions from Continuum Analytics  - go to https://www.continuum.io/downloads or http://conda.pydata.org/miniconda.html to download python distribution. 
