@@ -56,7 +56,7 @@ function in xarray/core/ops.py (it will be located in site-packages directory of
     
         return bool(flag_array.all())
 
- 
+This bug will be fixed in the upcoming release of xarray 
 
 # Installation
 
