@@ -67,11 +67,11 @@ To download PTSA you can either clone PTSA repository by typing the following fr
     mkdir PTSA_GIT
     cd PTSA_GIT
     git clone https://github.com/maciekswat/ptsa_new .
-    git checkout ptsa_1.0.0
+    git checkout ptsa_1.0.1
 
 or click the following link:
 
-https://github.com/maciekswat/ptsa_new/archive/ptsa_1.0.0.zip
+https://github.com/maciekswat/ptsa_new/archive/ptsa_1.0.1.zip
 
 which will download zipped repository to your machine.
 
