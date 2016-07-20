@@ -1,6 +1,14 @@
-Welcome to PTSA Wiki
+# Welcome to PTSA Wiki
 
-For Full PTSA documentation please see http://ptsa.readthedocs.io/en/latest/index.html
+## Documentation
+
+For full PTSA documentation please see http://ptsa.readthedocs.io/en/latest/index.html
+
+## Tutorial/Demo
+
+Please check ipython notebook for a self-contained PTSA tutorial/demo:
+https://github.com/maciekswat/ptsa_new/blob/master/ptsa/tests/test_classifier_notebook-R1111M-presentation.ipynb
+
 
 # Prerequisites
 To install PTSA on your machine you need the following software on your machine (we tested PTSA on linux and OSX systems):
