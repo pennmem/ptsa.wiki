@@ -2,7 +2,7 @@
 
 ## Documentation
 
-For full PTSA documentation please see http://ptsa.readthedocs.io/en/latest/index.html
+For full PTSA documentation please see https://pennmem.github.io/ptsa_new/html/index.html
 
 ## Tutorial/Demo
 
